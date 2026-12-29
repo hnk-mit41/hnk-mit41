@@ -2,10 +2,10 @@
 <h3 align="center">Master's Student at Meijo University / Hotta Lab.⚾</h3>
 
 <p align="center">
-  <a href="https://github.com/ppppeach-jam">
+  <a href="https://github.com/hnk-mit41">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
-  <a href="https://ppppeach-jam.github.io/">
+  <a href="https://hnk-mit41.github.io/">
     <img src="https://img.shields.io/badge/Portfolio-E91E63?style=for-the-badge&logo=googlechrome&logoColor=pink" alt="Website">
   <a href="https://user.competition.signate.jp/en/user/?user=fbeed0d8c4e34e7d85d41f43881d00c5">
     <img src="https://img.shields.io/badge/SIGNATE-Competition-000000?style=for-the-badge&logo=mediafire&logoColor=white" alt="SIGNATE">
@@ -69,9 +69,9 @@
 <h2>Status</h2>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ppppeach-jam/ppppeach-jam/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ppppeach-jam/ppppeach-jam/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ppppeach-jam/ppppeach-jam/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hnk-mit41/hnk-mit41/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hnk-mit41/hnk-mit41/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/hnk-mit41/hnk-mit41/output/github-contribution-grid-snake.svg">
 </picture>
 
 <br>
